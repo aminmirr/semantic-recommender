@@ -22,8 +22,8 @@ An end-to-end hybrid recommendation system that combines collaborative filtering
 ## 📂 Project Structure
 
 ```
-├── app.py                # Main application with data prep, model pipelines, and Gradio interface
-├── Musical_instruments_reviews.csv  # Raw Amazon reviews dataset (100 rows for demo)
+├── gradio_recommender.py # Main application with data prep, model pipelines, and Gradio interface
+├── Musical_instruments_reviews.csv  # Raw Amazon reviews dataset (10,261 reviews; the demo uses the first 100)
 ├── requirements.txt      # Python dependencies
 └── README.md             # Project overview and instructions
 ```
@@ -57,8 +57,8 @@ Try the live demo on Hugging Face Spaces:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YourUser/your-repo.git
-   cd your-repo
+   git clone https://github.com/aminmirr/semantic-recommender.git
+   cd semantic-recommender
    ```
 2. **Create a virtual environment**
    ```bash
@@ -77,12 +77,12 @@ Try the live demo on Hugging Face Spaces:
 - **Local**:
 
   ```bash
-  python app.py
+  python gradio_recommender.py
   ```
 
   Then open `http://localhost:7860` to interact.
 
-- **Hugging Face Spaces**: Push to your Space repository; Gradio will auto-detect `app.py`.
+- **Hugging Face Spaces**: Push to your Space repository and set `app_file: gradio_recommender.py` in the Space's README metadata (or rename the file to `app.py`).
 
 ---
 
@@ -109,8 +109,8 @@ Try the live demo on Hugging Face Spaces:
 ## 📂 ساختار پروژه
 
 ```
-├── app.py                # برنامه اصلی شامل آماده‌سازی داده، مدل‌ها و رابط Gradio
-├── Musical_instruments_reviews.csv  # دیتاست نقدهای آمازون (100 ردیف برای دمو)
+├── gradio_recommender.py # برنامه اصلی شامل آماده‌سازی داده، مدل‌ها و رابط Gradio
+├── Musical_instruments_reviews.csv  # دیتاست نقدهای آمازون (10,261 نقد؛ دمو از 100 ردیف اول استفاده می‌کند)
 ├── requirements.txt      # پیش‌نیازهای پایتون
 └── README.md             # توضیحات و راهنما
 ```
@@ -147,8 +147,8 @@ Try the live demo on Hugging Face Spaces:
 
 1. **کلون کردن مخزن**
    ```bash
-   git clone https://github.com/YourUser/your-repo.git
-   cd your-repo
+   git clone https://github.com/aminmirr/semantic-recommender.git
+   cd semantic-recommender
    ```
 2. **ایجاد محیط مجازی**
    ```bash
@@ -167,12 +167,12 @@ Try the live demo on Hugging Face Spaces:
 - **محلی**:
 
   ```bash
-  python app.py
+  python gradio_recommender.py
   ```
 
   سپس به `http://localhost:7860` مراجعه کنید.
 
-- **Hugging Face Spaces**: مخزن را در Space خود پوش کنید؛ Gradio به‌صورت خودکار `app.py` را شناسایی می‌کند.
+- **Hugging Face Spaces**: مخزن را در Space خود پوش کنید و در متادیتای README آن `app_file: gradio_recommender.py` را بنویسید (یا نام فایل را به `app.py` تغییر دهید).
 
 ---
 
